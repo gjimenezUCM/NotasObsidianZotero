@@ -1,0 +1,21 @@
+{
+  "pathToPandoc": "/usr/local/bin/pandoc",
+  "tooltipDelay": 400,
+  "zoteroGroups": [
+    {
+      "id": 1,
+      "name": "My Library"
+    }
+  ],
+  "renderCitations": true,
+  "renderCitationsReadingMode": true,
+  "renderLinkCitations": true,
+  "referencesHeadingLevel": 1,
+  "pullFromZotero": true,
+  "cslStyleURL": "https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl",
+  "referencesHeadingText": "Referencias",
+  "enableCiteKeyCompletion": true,
+  "showCitekeyTooltips": true,
+  "zoteroSource": "native",
+  "hideLinks": false
+}

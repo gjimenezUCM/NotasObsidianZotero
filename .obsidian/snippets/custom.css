@@ -1,0 +1,19 @@
+body {
+  --file-line-width: 900px;
+  font-size: 22px;
+}
+
+b, strong {
+  font-weight: 600;
+  color: var(--text-error);
+}
+
+i, emph, em {
+  color: #ebcb8bcc;
+}
+
+/* Callouts */
+.callout[data-callout="zot-link"] {
+    --callout-color: 153, 102, 255;
+    --callout-icon: lucide-link;
+}

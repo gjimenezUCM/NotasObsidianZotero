@@ -1,0 +1,36 @@
+{
+	"schemaVersion": "0.1.0",
+	"name": "GDC",
+	"behavior": "create",
+	"noteContentFormat": "# Abstract\n\n{{selector:dd>p|last}}",
+	"properties": [
+		{
+			"name": "title",
+			"value": "{{title}}",
+			"type": "text"
+		},
+		{
+			"name": "author",
+			"value": "{{selector:dl.player-info>dd|slice:1,3|join:\\\" - \\\"}}",
+			"type": "multitext"
+		},
+		{
+			"name": "year",
+			"value": "{{published|date:\\\"YYYY\\\"}}",
+			"type": "number"
+		},
+		{
+			"name": "url",
+			"value": "{{url}}",
+			"type": "text"
+		},
+		{
+			"name": "tags",
+			"value": "{{selector:ul#tags>li|join}}",
+			"type": "multitext"
+		}
+	],
+	"triggers": [],
+	"noteNameFormat": "{{title}}",
+	"path": "Clippings"
+}

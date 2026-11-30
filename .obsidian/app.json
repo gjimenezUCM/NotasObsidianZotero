@@ -1,0 +1,23 @@
+{
+  "attachmentFolderPath": "__Meta__/_images",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "_INBOX",
+  "promptDelete": false,
+  "spellcheck": true,
+  "spellcheckDictionary": [
+    "dataset"
+  ],
+  "legacyEditor": false,
+  "livePreview": false,
+  "tabSize": 4,
+  "alwaysUpdateLinks": true,
+  "defaultViewMode": "source",
+  "pdfExportSettings": {
+    "includeName": false,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "readableLineLength": true
+}

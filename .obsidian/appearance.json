@@ -1,0 +1,12 @@
+{
+  "baseFontSize": 24,
+  "cssTheme": "Clair de Lune",
+  "enabledCssSnippets": [
+    "custom",
+    "print"
+  ],
+  "accentColor": "",
+  "theme": "obsidian",
+  "baseFontSizeAction": true,
+  "showRibbon": true
+}

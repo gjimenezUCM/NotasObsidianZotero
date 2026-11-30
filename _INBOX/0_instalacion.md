@@ -1,0 +1,6 @@
+- Obsidian
+- [Zotero 10](https://www.zotero.org/)
+	- [Better Bibtex plugin](https://retorque.re/zotero-better-bibtex/installation/index.html)
+- En el navegador:
+	- Zotero Connector
+	- Obsidian Web clipper

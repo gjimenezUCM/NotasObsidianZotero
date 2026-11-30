@@ -1,0 +1,46 @@
+{
+  "displayMethod": "NAME",
+  "alwaysOpen": true,
+  "ignoreDocTags": "",
+  "ignoreTags": "define, include, defined, included, ifndef, endif",
+  "hideOnRootTags": "",
+  "sortType": "DISPNAME_ASC",
+  "sortExactFirst": false,
+  "sortTypeTag": "NAME_ASC",
+  "expandLimit": 0,
+  "disableNestedTags": false,
+  "hideItems": "NONE",
+  "ignoreFolders": "_INBOX, __Meta__",
+  "targetFolders": "",
+  "scanDelay": 250,
+  "useTitle": true,
+  "reduceNestedParent": false,
+  "frontmatterKey": "title",
+  "useTagInfo": false,
+  "tagInfo": "pininfo.md",
+  "mergeRedundantCombination": false,
+  "useVirtualTag": false,
+  "useFrontmatterTagsForNewNotes": false,
+  "newNoteTemplate": "",
+  "doNotSimplifyTags": true,
+  "overrideTagClicking": false,
+  "useMultiPaneList": false,
+  "archiveTags": "",
+  "disableNarrowingDown": false,
+  "expandUntaggedToRoot": false,
+  "disableDragging": false,
+  "linkConfig": {
+    "incoming": {
+      "enabled": true,
+      "key": ""
+    },
+    "outgoing": {
+      "enabled": true,
+      "key": ""
+    }
+  },
+  "linkShowOnlyFDR": true,
+  "linkCombineOtherTree": true,
+  "showListIn": "",
+  "displayFolderAsTag": false
+}
